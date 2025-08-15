@@ -1,0 +1,355 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(120deg, #fdfdfd, #cadaf7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background: #fff;
+  padding: 25px;
+  width: 350px;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+header {
+  font-size: 1.6em;
+  text-align: center;
+  margin-bottom: 15px;
+  font-weight: bold;
+  color: #333;
+}
+
+.tab-buttons {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.tab-buttons button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  background: #eee;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.tab-buttons button.active {
+  background: #2575fc;
+  color: #fff;
+  border-radius: 5px;
+}
+
+.form-outer {
+  position: relative;
+}
+
+.tab-content {
+  display: none;
+  opacity: 0;
+  transition: opacity 0.4s ease-in-out;
+}
+
+.tab-content.active {
+  display: block;
+  opacity: 1;
+}
+
+/* Updated scrollable form style */
+.scrollable-form {
+  max-height: 280px;
+  overflow-y: auto;
+  padding: 20px;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.scrollable-form::-webkit-scrollbar {
+  width: 6px;
+}
+
+.scrollable-form::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 4px;
+}
+
+.field {
+  margin-bottom: 15px;
+}
+
+.label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 5px;
+  font-size: 14px;
+  color: #333;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+select {
+  appearance: none;
+  background-image: url("data:image/svg+xml;utf8,<svg fill='%234a90e2' height='20' viewBox='0 0 24 24' width='20' xmlns='http://www.w3.org/2000/svg'><path d='M7 10l5 5 5-5z'/></svg>");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 16px;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #4a90e2;
+  box-shadow: 0 0 4px rgba(74, 144, 226, 0.4);
+}
+
+.password-wrapper {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.password-wrapper input {
+  flex: 1;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 8px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.btns {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.submit {
+  background-color: #4a90e2;
+  color: white;
+  border: none;
+  padding: 15px 40px;
+  font-size: 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  margin-top: 10px;
+}
+
+.submit:hover {
+  background-color: #357ABD;
+}
+
+.social-login {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+  color: #333;
+}
+
+.social-login p {
+  margin-bottom: 10px;
+  font-size: 15px;
+}
+
+.social-btn {
+  display: inline-block;
+  margin: 5px;
+  padding: 10px 15px;
+  border-radius: 6px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+  transition: background 0.3s, transform 0.2s;
+}
+/* google icon */
+.social-btn.google {
+  background: y;
+}
+.gsi-material-button {
+  -moz-user-select: none;
+  -webkit-user-select: none;
+  -ms-user-select: none;
+  -webkit-appearance: none;
+  background-color: WHITE;
+  background-image: none;
+  border: 1px solid #747775;
+  -webkit-border-radius: 4px;
+  border-radius: 4px;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+  color: #1f1f1f;
+  cursor: pointer;
+  font-family: 'Roboto', arial, sans-serif;
+  font-size: 14px;
+  height: 40px;
+  letter-spacing: 0.25px;
+  outline: none;
+  overflow: hidden;
+  padding: 6px 8px;
+  position: relative;
+  text-align: center;
+  -webkit-transition: background-color .218s, border-color .218s, box-shadow .218s;
+  transition: background-color .218s, border-color .218s, box-shadow .218s;
+  vertical-align: middle;
+  white-space: nowrap;
+  width: auto;
+  max-width: 200px;
+  min-width: min-content;
+}
+
+.gsi-material-button .gsi-material-button-icon {
+  height: 20px;
+  margin-right: 12px;
+  min-width: 20px;
+  width: 20px;
+}
+
+.gsi-material-button .gsi-material-button-content-wrapper {
+  -webkit-align-items: center;
+  align-items: center;
+  display: flex;
+  -webkit-flex-direction: row;
+  flex-direction: row;
+  -webkit-flex-wrap: nowrap;
+  flex-wrap: nowrap;
+  height: 100%;
+  justify-content: space-between;
+  position: relative;
+  width: 100%;
+}
+
+.gsi-material-button .gsi-material-button-contents {
+  -webkit-flex-grow: 1;
+  flex-grow: 1;
+  font-family: 'Roboto', arial, sans-serif;
+  font-weight: 500;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  vertical-align: top;
+}
+
+.gsi-material-button .gsi-material-button-state {
+  -webkit-transition: opacity .218s;
+  transition: opacity .218s;
+  bottom: 0;
+  left: 0;
+  opacity: 0;
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+
+.gsi-material-button:disabled {
+  cursor: default;
+  background-color: #ffffff61;
+  border-color: #1f1f1f1f;
+}
+
+.gsi-material-button:disabled .gsi-material-button-contents {
+  opacity: 38%;
+}
+
+.gsi-material-button:disabled .gsi-material-button-icon {
+  opacity: 38%;
+}
+
+.gsi-material-button:not(:disabled):active .gsi-material-button-state, 
+.gsi-material-button:not(:disabled):focus .gsi-material-button-state {
+  background-color: #303030;
+  opacity: 12%;
+}
+
+.gsi-material-button:not(:disabled):hover {
+  -webkit-box-shadow: 0 1px 2px 0 rgba(60, 64, 67, .30), 0 1px 3px 1px rgba(60, 64, 67, .15);
+  box-shadow: 0 1px 2px 0 rgba(60, 64, 67, .30), 0 1px 3px 1px rgba(60, 64, 67, .15);
+}
+
+.gsi-material-button:not(:disabled):hover .gsi-material-button-state {
+  background-color: #303030;
+  opacity: 8%;
+}
+ 
+
+
+
+/* facebook icon  */
+.social-btn.facebook {
+  background: #4267B2;
+}
+
+.social-btn:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+  }
+
+
+/* OTP Verification */
+#otpVerification { background: #f9f9ff; padding: 25px; border-radius: 15px; box-shadow: 0 6px 20px rgba(0,0,0,0.12); text-align: center; max-width: 400px; margin: 0 auto; }
+
+.otp-boxes { display: flex; justify-content: center; gap: 10px; margin: 15px 0; }
+
+.otp-boxes .otp-digit { width: 25px; height: 35px; font-size: 1.4em; text-align: center; border-radius: 10px; border: 1.5px solid #ccc; transition: all 0.3s; }
+
+.otp-boxes .otp-digit:focus { border-color: #2575fc; box-shadow: 0 0 6px rgba(37,117,252,0.3); outline: none; }
+
+#otp-message { font-size: 14px; color: red; margin-bottom: 8px; font-weight: 500; }
+
+#otp-timer { font-size: 13px; color: #666; margin-bottom: 12px; }
+
+#verifyOtpBtn, #resendOtpBtn { background-color: #2575fc; color: #fff; border: none; padding: 10px 16px; border-radius: 8px; cursor: pointer; transition: background 0.3s, transform 0.2s; margin: 5px; min-width: 120px; }
+
+#verifyOtpBtn:hover, #resendOtpBtn:hover { background-color: #1b5ecc; transform: translateY(-2px); }
+
+#resendOtpBtn:disabled { background-color: #999; cursor: not-allowed; opacity: 0.6; }
+
+@media (max-width: 480px) {
+  .otp-boxes .otp-digit { width: 40px; height: 50px; font-size: 1.2em; }
+  #verifyOtpBtn, #resendOtpBtn { width: 90%; font-size: 15px; padding: 12px; }
+}
+
+
+
+
+@media (max-width: 480px) {
+  .container {
+    padding: 20px;
+    width: 100%;
+  }
+
+  header {
+    font-size: 1.4em;
+  }
+
+  .tab-buttons button {
+    padding: 14px;
+    font-size: 1.1em;
+  }
+
+  input,
+  select {
+    font-size: 16px;
+    padding: 16px 14px;
+  }
+
+  .submit {
+    font-size: 1.1em;
+    padding: 16px;
+  }
+}
